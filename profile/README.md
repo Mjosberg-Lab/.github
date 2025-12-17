@@ -1,4 +1,4 @@
-# Mjösberg Lab - Bioinformatics Code Repository
+# Mjösberg Lab - Code Repository
 
 Welcome to the bioinformatics code repository of the **Human Innate Lymphoid Cell Lab** led by Jenny Mjösberg at Karolinska Institutet.
 
